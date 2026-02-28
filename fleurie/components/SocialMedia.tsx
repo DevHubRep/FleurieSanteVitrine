@@ -1,10 +1,7 @@
 import React from 'react';
-import { Facebook, MessageCircle, Music, Instagram, Linkedin } from 'lucide-react';
 import {FaInstagram, FaTiktok} from "react-icons/fa";
 import { FaFacebookF } from 'react-icons/fa';
 import { FaLinkedin } from 'react-icons/fa';
-import {FaWhatsapp} from 'react-icons/fa';
-
 
 const SocialIcons = () => {
     const socialIcons = [

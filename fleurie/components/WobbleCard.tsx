@@ -87,7 +87,7 @@ export default function ServicesSection() {
                   handleOpenModal(
                     "Marketing Produits",
                     "Nos stratégies visuelles et rédactionnelles augmentent vos conversions et renforcent votre image.",
-                   
+                    null
                   )
                 }
                 className="z-10 relative bg-white text-black text-sm font-semibold py-2 px-4 rounded-xl hover:bg-gray-200 transition"
@@ -113,7 +113,7 @@ export default function ServicesSection() {
                   handleOpenModal(
                     "Cyber Sécurité",
                     "Notre équipe met en place des solutions proactives pour protéger vos données, anticiper les attaques et garantir la continuité de vos activités.",
-                   
+                    null
                   )
                 }
                 className="z-10 relative bg-white text-black text-sm font-semibold py-2 px-4 rounded-xl hover:bg-gray-200 transition"

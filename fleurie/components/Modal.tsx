@@ -1,8 +1,6 @@
 'use client';
 
 import { motion, AnimatePresence } from "framer-motion";
-import { ReactNode } from "react";
-
 type ModalProps = {
   isOpen: boolean;
   onClose: () => void;

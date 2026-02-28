@@ -32,10 +32,10 @@ import Image from 'next/image';
                         </h4>
                         <p className="mb-4 text-xl text-[#6B4E57] transition-all duration-300 hover:text-[#E91E63]">
                           <span className="font-semibold">Aller directement au contact des prescripteurs.</span>
-                          C'est ce qu'on appelle la visite médicale. Elle consiste à faire la promotion des médicaments ou de produits par la délivrance d'une information médicale de qualité et à en assurer le bon usage auprès des acteurs de santé.
+                          C&apos;est ce qu&apos;on appelle la visite médicale. Elle consiste à faire la promotion des médicaments ou de produits par la délivrance d&apos;une information médicale de qualité et à en assurer le bon usage auprès des acteurs de santé.
                         </p>
                         <p className="text-xl text-[#6B4E57] transition-all duration-300 hover:text-[#E91E63]">
-                          Avec l'avènement d'internet, la visite médicale change de visage. Les visites virtuelles, ou e-detailing, se développent, permettant des rencontres à distance en visio et répondant au besoin des médecins manquant de temps.
+                          Avec l&apos;avènement d&apos;internet, la visite médicale change de visage. Les visites virtuelles, ou e-detailing, se développent, permettant des rencontres à distance en visio et répondant au besoin des médecins manquant de temps.
                         </p>
                       </div>
                     </div>

@@ -60,7 +60,7 @@ import React from 'react';
                               y: -15,
                               scale: 1.03,
                               transition: {
-                                type: "spring",
+                                type: "spring" as const,
                                 stiffness: 400,
                                 damping: 8
                               }

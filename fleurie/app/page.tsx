@@ -1,7 +1,6 @@
 'use client';
 
 import React, { useState } from "react";
-import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 
 import Header from "@/components/Header";
@@ -21,7 +20,7 @@ type ModalProps = {
   isOpen: boolean;
   onClose: () => void;
   title: string;
-  content: string;
+  content: React.ReactNode;
 };
 
 function Modal({ isOpen, onClose, title, content }: ModalProps) {
@@ -98,7 +97,7 @@ export default function Home() {
           </div>
         </div>
       ),
-    },,
+    },
    {
      id: 2,
      title: "Distribution",
